@@ -77,6 +77,12 @@ $$y = \text{MLP Head}(\text{LN}(z_L^0))$$
 - Scaling law 在视觉领域的验证，意味着 VLA 同样可以通过扩大数据和模型来持续提升
 - 理解 ViT 的位置编码机制对后续理解 VLA 中如何编码空间信息很关键
 
+### 2026-02-26 补充理解
+- **Embedding 的本质**：embedding 不只是降维或编码，而是把离散/非结构化的输入（patch、word）映射到一个连续的语义空间，让"相似的东西靠得近"。ViT 的 patch embedding 就是让相似视觉内容在高维空间中聚集
+- **Position Embedding 为什么必要**：Transformer 的 self-attention 本身是排列不变的（permutation invariant），不区分 token 顺序。position embedding 注入了空间位置信息，让模型知道每个 patch "在图像的哪里"。没有它，模型会把打乱顺序的 patch 当成同一张图
+- **Transformer → ViT 的关系**：ViT 的核心洞察是 Transformer 本身并不关心输入是什么模态，它只处理一组向量序列。ViT 做的唯一改动就是把图像 patch 变成向量序列，其余完全复用 NLP Transformer — 这正是 "模态无关架构" 的起点
+- **非线性的深层意义**：FFN 中的 GELU 激活不只是 "加个非线性"，它使得网络能在高维空间中构造复杂的决策边界。如果没有非线性，无论堆多少层 Transformer，整个网络都只能做线性变换，表达能力和单层线性层一样
+
 ## ❓ 未解决的疑问
 - [ ] ViT 在机器人视觉中的 patch size 选择如何影响细粒度操作识别？
 - [ ] 后续 VLA 模型是否都使用预训练 ViT 权重，还是从头训练？

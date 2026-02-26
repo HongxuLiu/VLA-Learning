@@ -59,6 +59,13 @@ def gelu_approx(x):
     ))
 ```
 
+## 非线性的深层意义
+> 如果去掉所有激活函数，无论堆多少层 Transformer，整个网络都退化为一个线性变换 $\mathbf{y} = \mathbf{W}_L \cdots \mathbf{W}_2 \mathbf{W}_1 \mathbf{x} = \mathbf{W}' \mathbf{x}$，表达能力和单层一样。非线性激活使得：
+> 1. 网络能在 embedding 空间中构造**复杂的决策边界**（不只是超平面）
+> 2. 每一层都能对上一层的特征做**非线性重组**，逐层提取更抽象的模式
+> 3. FFN 中的 GELU 让 Transformer 不只是在做 token 之间的线性混合，而是能学到复杂的特征变换
+
 ## 相关概念
 - [[Hidden_Layer]] — 激活函数作用在隐藏层每个神经元的输出上
+- [[Embedding]] — 非线性激活让 embedding 空间的表征能力更丰富
 - [[01_ViT]] — ViT FFN 使用 GELU 作为激活函数
