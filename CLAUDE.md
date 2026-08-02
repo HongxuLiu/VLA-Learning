@@ -62,6 +62,7 @@ Transformer → ViT → Diffusion → World Model → VLA(背景) → WAM
 
 1. 【建议开场】MNIST 迷你 DDPM 动手(见第 3 节),写代码时现场补前向加噪闭式公式。
 2. 之后理论推进:flow matching(从"猜噪声=猜修正量"自然升级;学完可直读 π0/π0.5 论文的 action expert 部分)。
+2b. 论文精读线(2026-08-02 确立,与动手线咬合):① DDPM(MNIST 动手后读;目标只是读懂 Algorithm 1/2 两框=训练五步+采样四拍;第 3 节变分推导第一遍明确跳过)→ ② DiT(好读,ViT+Diffusion 合体,WAM 骨干)→ ③ flow matching 原论文放最后,先由 Claude 讲直觉、再读教程式材料、按需回原文。读法守则:第一遍只读图/算法框/实验,对照"八站"寻宝,读完按 Papers/Week01/01_ViT.md 先例写笔记提交。
 3. 每学完一块:更新 Concepts/ 笔记 + Git 提交。
 4. 保持批判性:WAM 是"GPT-2 时刻"(有潜力≠生产可靠),别被热度带偏,先把地基打牢。
 
