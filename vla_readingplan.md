@@ -13,7 +13,7 @@
 
 ## 论文列表总览
 
-按**依赖关系**排列，分为 4 个层级：基础组件 → 策略方法 → VLA 核心 → 前沿进展。共 40 篇。
+按**依赖关系**排列，分为 4 个层级：基础组件 → 策略方法 → VLA 核心 → 前沿进展。共 42 篇（2026-08-04 增补 #41–42）。
 
 | 编号 | 层级 | 论文 | 年份 | 会议/期刊 | 关键词 |
 |:---:|:---:|------|:---:|:---:|------|
@@ -57,6 +57,8 @@
 | 38 | 推理 | ThinkAct: Decoupled Reasoning + Execution | 2025 | — | 推理与执行解耦 |
 | 39 | 世界模型 | UniVLA: Unified AR VLA with World Modeling | 2025 | — | 世界模型训练目标 |
 | 40 | 世界模型 | Cosmos Policy: Video FM as Robot Policy Backbone | 2026 | — | 视频基础模型做策略 |
+| 41 | 世界模型 | Fast-WAM: Do WAMs Need Test-time Future Imagination? | 2026 | — | 推理时去掉未来想象,单次前向出动作,190ms;直击 RFP 实时性矛盾 |
+| 42 | 世界模型 | WAM4D: Fast 4D World Action Model via Spatial Register Tokens | 2026 | — | 空间寄存 token 加速 4D WAM |
 
 ---
 
